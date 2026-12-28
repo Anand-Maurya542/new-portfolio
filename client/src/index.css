@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans text-ink bg-cream antialiased selection:bg-lime selection:text-ink;
+  line-height: 1.6;
+}
+
+@layer components {
+  .brutal-btn {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-ink font-display font-medium text-ink shadow-brutal transition-all duration-150;
+  }
+
+  .brutal-btn:hover {
+    @apply translate-x-[2px] translate-y-[2px] shadow-brutal-sm;
+  }
+
+  .brutal-btn:active {
+    @apply translate-x-[4px] translate-y-[4px] shadow-none;
+  }
+}
+
+/* Keep devicons crisp against light pastel surfaces */
+[class^='devicon-'],
+[class*=' devicon-'] {
+  color: #111111;
+}
+
+/* Respect reduced motion for marquee */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}

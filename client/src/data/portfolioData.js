@@ -6,9 +6,9 @@ export const profile = {
   eyebrow: 'MCA Student · MNNIT Allahabad',
   subline:
     'Building scalable web applications, solving algorithmic challenges, and continuously learning modern technologies.',
-  resumePath: '/assets/Resume-Anand.pdf',
+  resumePath: `${import.meta.env.BASE_URL}assets/Resume-Anand.pdf`,
   resumeDownloadName: 'Anand-Kumar-Maurya-Resume.pdf',
-  photo: '/assets/photoAnand.jpg',
+  photo: `${import.meta.env.BASE_URL}assets/photoAnand.jpg`,
   stat: { number: '1000+', label: 'DSA Problems Solved' },
 }
 
